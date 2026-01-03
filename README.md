@@ -1,5 +1,5 @@
 
-<h1><img src="./icon.png" width="125" height="125" aria-hidden="true" align="right" /></h1>
+<img src="./icon.png" width="125" height="125" aria-hidden="true" align="right" />
 
 # RustPython v2
 
