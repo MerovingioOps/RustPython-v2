@@ -12,7 +12,7 @@ pub fn main() {
     let args = Args::parse();
 
     if let Some(s) = args.input {
-        code::main(s);
+        code::main(&s);
     } else {
         ie::main();
     }
