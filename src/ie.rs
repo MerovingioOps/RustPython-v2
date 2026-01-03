@@ -1,4 +1,4 @@
-mod code;
+use crate::code;
 use std::io;
 
 pub fn main() {
