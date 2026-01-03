@@ -1,0 +1,18 @@
+
+cff-version: 1.2.0
+title: RustPython v2
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Power Trip
+    email: gorzan0123@gmail.com
+    orcid: 'https://orcid.org/0009-0009-8814-7456'
+repository-code: 'https://github.com/Power-Trip-Labs/RustPython-v2'
+abstract: A python interpreter made in Rust.
+keywords:
+  - python
+  - rust
+  - rustpython
+license: MIT
