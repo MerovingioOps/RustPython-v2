@@ -1,7 +1,6 @@
 
 use std::process;
 use std::fs;
-use std::io;
 
 pub fn main(filename: &str) {
     let contents : String;

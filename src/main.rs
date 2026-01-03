@@ -2,7 +2,6 @@ mod code;
 mod ie;
 
 use clap::Parser;
-use std::io;
 
 #[derive(Parser)]
 struct Args {
