@@ -15,7 +15,7 @@ fn execution() {
         .read_line(&mut line)
         .expect("Failed to read line");
     
-    line = line.trim();
+    line = line.trim().to_string();
     print!('\n');
     code::run_line(line);
 }
