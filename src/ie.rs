@@ -2,6 +2,7 @@ use crate::code;
 use std::io::{self, Write};
 
 pub fn main() {
+    println!("RustPython-v2 v1.0.0");
     loop {
         execution();
     }
