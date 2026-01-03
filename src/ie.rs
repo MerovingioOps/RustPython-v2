@@ -16,6 +16,6 @@ fn execution() {
         .expect("Failed to read line");
     
     line = line.trim().to_string();
-    print!('\n');
+    print!("{}", '\n');
     code::run_line(line);
 }
