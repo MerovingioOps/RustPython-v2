@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 name: Rust
 
 on:
@@ -45,3 +45,4 @@ jobs:
     - name: Run tests
       run: cargo test --verbose
 >>>>>>> d3143323807030b82a179850cad53352137670fa
+
