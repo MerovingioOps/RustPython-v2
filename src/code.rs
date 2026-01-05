@@ -3,14 +3,14 @@ use std::process;
 use std::fs;
 
 pub fn main(filename: &str) {
-    let contents : String;
-    match fs::read_to_string(filename) {
-        Ok(file_contents) => contents = file_contents,
+    
+    let contents : String = match fs::read_to_string(filename) {
+        Ok(file_contents) => file_contents,
         Err(e) => {
             eprintln!("Error reading file: {}", e);
             process::exit(1);
         },
-    }
+    };
     run_file(contents);
 }
 
